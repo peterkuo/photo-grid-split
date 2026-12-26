@@ -83,3 +83,11 @@ node ../webapp-kit/tools/stability-smoke.mjs photo-grid-split
 - 瀏覽器是否能直接解碼 HEIC 視系統版本而定（iOS Safari 通常自動支援或轉檔，桌機非 Safari 可能無法讀 HEIC，已提供清晰錯誤提示）。
 - `v001 · Beta` 轉正前須補齊 5 角色黑盒假人驗貨（Persona QA）。
 - **下一步**：由常駐窗口「GH 發布員」接手單線執行 `gh repo create peterkuo/photo-grid-split --public`、推送 `main`、啟用 Pages、線上驗收與投遞 `directory-queue`（並於公開清單標記 `Beta`）。
+
+## GitHub 發布紀錄（GH 發布員）
+- **發布時間**：2026-12-26T15:17:44.496Z
+- **GitHub 儲存庫**：https://github.com/peterkuo/photo-grid-split（Public，分支 `main`）
+- **Pages 來源**：`main` 根目錄（`/`）
+- **正式網址**：https://peterkuo.github.io/photo-grid-split/
+- **發布版號**：v001
+- **公關佇列**：已透過 `publish-app.mjs photo-grid-split --sync --queue` 投遞至 `webApps` 待合批收錄。
